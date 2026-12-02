@@ -1,0 +1,14 @@
+# Data runtime (dibuat otomatis oleh app) - jangan di-commit
+/data/
+/uploads/
+
+# Temp / backup
+*.tmp
+*.bak
+*.log
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
